@@ -1,7 +1,7 @@
 ---------------------
 ---------------------
 
-# This documentation is for tall-forms < v3.1.0
+# This documentation is for tall-forms <= v3.1.0
 **2020-09-04**
 
 If you are using a newer version see the [master repo documentation](https://github.com/tanthammar/tall-forms/wiki)
