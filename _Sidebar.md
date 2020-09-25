@@ -1,4 +1,4 @@
-* [Installation](https://github.com/tanthammar/tall-forms/wiki/Installation)
+* [Installation](/Installation)
   * [Tutorial](https://github.com/tanthammar/tall-forms/wiki/Installation-tutorial)
 * [Config](https://github.com/tanthammar/tall-forms/wiki/Config)
 * [Properties](https://github.com/tanthammar/tall-forms/wiki/Properties)
