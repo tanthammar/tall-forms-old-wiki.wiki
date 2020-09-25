@@ -1,4 +1,4 @@
-# See the [Tutorial page](/wiki/Installation-tutorial) for all installation options.
+# See the [Tutorial page](../wiki/Installation-tutorial) for all installation options.
 
 ### Requirements
 
