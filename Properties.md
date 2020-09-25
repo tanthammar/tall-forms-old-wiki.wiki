@@ -59,9 +59,9 @@ This is the default action type. If it is an `update` form you do not need to do
 
 ### `$formTitle`
 - If `$spaMode = false` **(default)** the title is **automatically displayed** above the form.
-- If `$spaMode = true` you have to add `{{ $formTitle }}` to your `pages.default` blade component where you want to display the form title [see Layout](https://github.com/tanthammar/tall-forms/wiki/Layout).
+- If `$spaMode = true` you have to add `{{ $formTitle }}` to your `pages.default` blade component where you want to display the form title [see Layout](../wiki/Layout).
 - Set `$formTitle = null` to **hide** the form title in all cases.
-- You can set a default formTitle in the config file. [see Config](https://github.com/tanthammar/tall-forms/wiki/Config)
+- You can set a default formTitle in the config file. [see Config](../wiki/Config)
 
 Example:
 
@@ -103,15 +103,15 @@ You can override the components default method:
 
     
 ### `$inline`
-[see Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
+[see Layout](../wiki/Layout)
 
 
 ### `$spaMode`
-[see Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
+[see Layout](../wiki/Layout)
 
 
 ### `$spaLayout`
-[see Layout](https://github.com/tanthammar/tall-forms/wiki/Layout)
+[see Layout](../wiki/Layout)
 
 
 
@@ -144,5 +144,5 @@ Or, via `.env` to apply globally:
     
     
 ### `$formWrapper`
-[see Styling](https://github.com/tanthammar/tall-forms/wiki/Styling)
+[see Styling](../wiki/Styling)
 

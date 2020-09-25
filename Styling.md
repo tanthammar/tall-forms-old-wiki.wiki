@@ -1,9 +1,9 @@
 # Publish the source code
 
-- **(NOT recommended)** Publish the form components view file if you want full control over the styling. [see config](https://github.com/tanthammar/tall-forms/wiki/Config)
+- **(NOT recommended)** Publish the form components view file if you want full control over the styling. [see config](../wiki/Config)
 
 # Config styling options
-- Publish the config file for default form classes. [see config](https://github.com/tanthammar/tall-forms/wiki/Config) 
+- Publish the config file for default form classes. [see config](../wiki/Config) 
 
 # Form wrapper classes
 
@@ -34,7 +34,7 @@ Field::make('City')
 
 ### `view(string $viewname)` Custom view
 
-[See view field option](https://github.com/tanthammar/tall-forms/wiki/Field-Options#viewview) Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
+[See view field option](../wiki/Field-Options#viewview) Pass a view `path.name` to replace the default field view. Useful for more complex field elements not included in the package.
 
 
 

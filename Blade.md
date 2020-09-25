@@ -61,6 +61,6 @@ properties with default values and options
 # Error icon
 # Field Wrapper
 # Notification
-[See Notifications](https://github.com/tanthammar/tall-forms/wiki/Notification-trait)
+[See Notifications](../wiki/Notification-trait)
 
 More docs coming

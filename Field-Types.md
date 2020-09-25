@@ -95,12 +95,12 @@ Sets the field to be a `radio` element. **`$options`** = An array of options to 
 
 ### `relation()`
 
-[See Relationships page](https://github.com/tanthammar/tall-forms/wiki/Relationships)
+[See Relationships page](../wiki/Relationships)
 
 
 ### `custom()`
 
-[See Custom Field page](https://github.com/tanthammar/tall-forms/wiki/Custom-Field)
+[See Custom Field page](../wiki/Custom-Field)
 
 
 # Important for date inputs

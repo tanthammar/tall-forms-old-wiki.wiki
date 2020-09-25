@@ -73,10 +73,10 @@ Example:
     
 
 ### `fields_updated($field, $value)`, edit values in realtime
-[See Lifecycle Hooks](https://github.com/tanthammar/tall-forms/wiki/Lifecycle-Hooks)
+[See Lifecycle Hooks](../wiki/Lifecycle-Hooks)
 
 ### `updatedFoo($value)`, edit values in realtime
-[See Lifecycle Hooks](https://github.com/tanthammar/tall-forms/wiki/Lifecycle-Hooks)
+[See Lifecycle Hooks](../wiki/Lifecycle-Hooks)
 
 
 ### `success()`, not needed
@@ -104,7 +104,7 @@ Example, override default:
 ```
 
 ### `delete()`
-You probably want to override the default delete method. [See $showDelete property](https://github.com/tanthammar/tall-forms/wiki/Properties#showdelete)
+You probably want to override the default delete method. [See $showDelete property](../wiki/Properties#showdelete)
 
 
     
@@ -121,7 +121,7 @@ Example:
     
 ### `saveAndGoBackResponse()`
 
-[Also read $showgoback property](https://github.com/tanthammar/tall-forms/wiki/Properties#showgoback)
+[Also read $showgoback property](../wiki/Properties#showgoback)
  This method defines the response after successful submission via the `Save & Go Back` button. By default it uses a version of `redirect()->back()`. See the source code.
 
 Example:
